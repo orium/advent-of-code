@@ -5,6 +5,7 @@ authors = ["Diogo Sousa <diogogsousa@gmail.com>"]
 edition = "2024"
 
 [dependencies]
+itertools = "0.15.0"
 
 [profile.dev]
 opt-level = 3
