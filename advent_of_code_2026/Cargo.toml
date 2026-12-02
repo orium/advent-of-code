@@ -1,0 +1,25 @@
+[package]
+name = "advent_of_code_2026"
+version = "0.1.0"
+authors = ["Diogo Sousa <diogogsousa@gmail.com>"]
+edition = "2024"
+
+[dependencies]
+
+[profile.dev]
+opt-level = 3
+lto = "thin"
+
+[lints.clippy]
+all = { level = "warn", priority = -2 }
+correctness = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -2 }
+
+match_bool = "allow"
+cast_lossless = "allow"
+cast_possible_truncation = "allow"
+explicit_iter_loop = "allow"
+cast_possible_wrap = "allow"
+cast_sign_loss = "allow"
+match_same_arms = "allow"
+single_match_else = "allow"
